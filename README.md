@@ -37,5 +37,5 @@ This frontend works with a FastAPI backend (or any REST API) to manage users, ca
 1. Clone the repository:
 
 ```bash
-git clone <your-frontend-repo-url>
+git clone : https://github.com/Chinthurajendran/Smart-Expense-Tracker-frontend
 cd frontend
